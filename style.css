@@ -1,0 +1,286 @@
+/* ===== СБРОС И БАЗА ===== */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Inter', sans-serif;
+background: #fafafa;
+color: #1e1e1e;
+padding: 2rem 1rem;
+}
+
+.container {
+max-width: 1100px;
+margin: 0 auto;
+background: #fff;
+border-radius: 32px;
+box-shadow: 0 20px 60px rgba(0,0,0,0.04);
+padding: 2.5rem 2rem;
+}
+
+/* ===== ШАПКА ===== */
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-bottom: 2rem;
+border-bottom: 1px solid #ececec;
+flex-wrap: wrap;
+gap: 1rem;
+}
+
+.logo {
+font-weight: 600;
+font-size: 1.25rem;
+}
+.logo span {
+color: #4f7cff;
+}
+
+nav {
+display: flex;
+gap: 2rem;
+font-size: 0.95rem;
+}
+nav a {
+text-decoration: none;
+color: #555;
+transition: .2s;
+}
+nav a:hover {
+color: #4f7cff;
+}
+
+/* ===== ГЕРОЙ ===== */
+.hero {
+display: flex;
+align-items: center;
+gap: 4rem;
+padding: 3rem 0 2rem;
+flex-wrap: wrap;
+}
+
+.hero-content {
+flex: 1 1 300px;
+}
+
+.hero-content .badge {
+background: #eef3ff;
+color: #4f7cff;
+font-size: 0.8rem;
+font-weight: 600;
+padding: 0.3rem 0.8rem;
+border-radius: 20px;
+display: inline-block;
+margin-bottom: 1rem;
+}
+
+.hero-content h1 {
+font-size: 2.8rem;
+font-weight: 600;
+letter-spacing: -0.03em;
+margin-bottom: 0.5rem;
+}
+.hero-content h1 span {
+color: #4f7cff;
+}
+
+.hero-content p {
+font-size: 1.1rem;
+color: #555;
+margin-bottom: 2rem;
+max-width: 450px;
+}
+
+.hero-buttons {
+display: flex;
+gap: 1rem;
+flex-wrap: wrap;
+}
+
+.btn {
+display: inline-block;
+padding: 0.8rem 2rem;
+border-radius: 40px;
+font-weight: 500;
+text-decoration: none;
+transition: .2s;
+border: none;
+cursor: pointer;
+}
+.btn-primary {
+background: #4f7cff;
+color: #fff;
+}
+.btn-primary:hover {
+background: #3a66e6;
+}
+.btn-outline {
+background: transparent;
+color: #1e1e1e;
+border: 1px solid #d0d0d0;
+}
+.btn-outline:hover {
+border-color: #4f7cff;
+color: #4f7cff;
+}
+
+/* ===== ФОТО (КРУГ) ===== */
+.hero-photo {
+flex: 0 0 200px;
+width: 200px;
+height: 200px;
+border-radius: 50%;
+background: #eef3ff;
+display: flex;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+box-shadow: 0 12px 30px rgba(79,124,255,0.15);
+}
+.hero-photo img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+.hero-photo .placeholder {
+font-size: 4rem;
+font-weight: 300;
+color: #4f7cff;
+}
+
+/* ===== ОБЩИЕ СТИЛИ СЕКЦИЙ ===== */
+.section {
+margin-top: 4rem;
+}
+.section h2 {
+font-size: 1.8rem;
+font-weight: 500;
+letter-spacing: -0.02em;
+margin-bottom: 1.5rem;
+}
+.section h2::after {
+content: '';
+display: block;
+width: 40px;
+height: 4px;
+background: #4f7cff;
+border-radius: 4px;
+margin-top: 0.5rem;
+}
+
+.about-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 2rem;
+margin-top: 1rem;
+}
+.about-text {
+color: #444;
+}
+
+.skills-list {
+list-style: none;
+display: flex;
+flex-wrap: wrap;
+gap: 0.6rem;
+}
+.skills-list li {
+background: #f1f4f9;
+padding: 0.4rem 1rem;
+border-radius: 30px;
+font-size: 0.9rem;
+color: #1e1e1e;
+}
+
+/* ===== БЛОК КОНТАКТОВ ===== */
+.contact-block {
+display: flex;
+flex-wrap: wrap;
+gap: 2rem;
+align-items: center;
+justify-content: space-between;
+background: #f8faff;
+padding: 2rem 2.5rem;
+border-radius: 24px;
+margin-top: 2rem;
+}
+.contact-info {
+display: flex;
+flex-wrap: wrap;
+gap: 1.5rem;
+}
+.contact-item {
+display: flex;
+align-items: center;
+gap: 0.5rem;
+color: #333;
+font-size: 0.95rem;
+}
+.contact-item .icon {
+font-size: 1.2rem;
+}
+
+.resume-btn {
+background: #1e1e1e;
+color: #fff;
+padding: 0.7rem 2rem;
+border-radius: 40px;
+text-decoration: none;
+font-weight: 500;
+transition: .2s;
+}
+.resume-btn:hover {
+background: #4f7cff;
+}
+
+/* ===== ПОДВАЛ ===== */
+footer {
+margin-top: 3rem;
+text-align: center;
+color: #aaa;
+font-size: 0.85rem;
+border-top: 1px solid #ececec;
+padding-top: 2rem;
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 768px) {
+.container {
+padding: 1.5rem;
+}
+.hero {
+flex-direction: column-reverse;
+text-align: center;
+gap: 2rem;
+}
+.hero-content p {
+max-width: 100%;
+}
+.hero-buttons {
+justify-content: center;
+}
+.hero-photo {
+flex: 0 0 150px;
+width: 150px;
+height: 150px;
+}
+.about-grid {
+grid-template-columns: 1fr;
+}
+.contact-block {
+flex-direction: column;
+align-items: stretch;
+text-align: center;
+}
+.contact-info {
+justify-content: center;
+}
+header {
+flex-direction: column;
+align-items: center;
+}
+}
